@@ -1,1 +1,1 @@
-Welcome to the Parcial2_Multiprocesadores wiki!
+En esta wiki se presentan los trabajos realizados durante el semestre en la materia de Multiprocesadores.
