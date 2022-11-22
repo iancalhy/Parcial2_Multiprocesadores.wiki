@@ -16,11 +16,19 @@ PCIan:
 
 ![image](https://user-images.githubusercontent.com/69701568/203246172-a77e39d2-a3bb-43bc-b4c1-34950f2736b5.png)
 
-Maquina Virtual:
+Máquina Virtual:
 
 ![image](https://user-images.githubusercontent.com/69701568/203247646-cc7ffa12-395f-49f4-883b-b56618a67bc1.png)
 
 Tuvo mejor tiempo de ejecución la maquina virtual.
 
 Para la actividad 1.4:
+Se usaron 10000000 de pasos para que la maquina virtual lo pudiera ejecutar y estas son las gráficas obtenidas:
 
+PCIan: (tiempo mínimo = 0.01)
+
+![image](https://user-images.githubusercontent.com/69701568/203252676-5acabb3e-0856-47dc-aa9c-db4c0418570d.png)
+
+Máquina Virtual: (tiempo mínimo = 0.043128)
+
+![image](https://user-images.githubusercontent.com/69701568/203252391-2af314e0-98eb-4b3e-bc41-e193f698bc8e.png)
