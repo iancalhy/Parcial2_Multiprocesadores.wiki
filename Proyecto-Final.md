@@ -10,3 +10,17 @@ Se espera un rendimiento bueno, no mayor al del equipo personal del cual estas s
 
 # **Resultados**
 Luego de correr la siguientes actividades estos son los resultados:
+
+Para la actividad 1.3 obtenemos:
+PCIan:
+
+![image](https://user-images.githubusercontent.com/69701568/203246172-a77e39d2-a3bb-43bc-b4c1-34950f2736b5.png)
+
+Maquina Virtual:
+
+![image](https://user-images.githubusercontent.com/69701568/203247646-cc7ffa12-395f-49f4-883b-b56618a67bc1.png)
+
+Tuvo mejor tiempo de ejecución la maquina virtual.
+
+Para la actividad 1.4:
+
