@@ -8,6 +8,26 @@ Se espera un rendimiento bueno, no mayor al del equipo personal del cual estas s
 
 ![image](https://user-images.githubusercontent.com/69701568/203244297-f663bd07-0ca2-40fe-a6ee-5c76f5e92fa7.png)
 
+# **Desarrollo**
+Primero se visitó el sitio web de google cloud y se inició la prueba gratuita que el sistema ofrece.
+Segundo se configuró la instancia virtual con los siguientes parametros:
+
+![image](https://user-images.githubusercontent.com/69701568/203266941-1f180dd9-2721-4f0b-9a26-08bb98f3561b.png)
+
+Posteriormente nos conectamos a la maquina virtual a través de una consola segura SSH:
+
+![image](https://user-images.githubusercontent.com/69701568/203267749-fb40a122-bf39-4b9d-8168-875be0646154.png)
+
+Se instaló el compilador gcc y se subieron los archivos a través de la opción que nos da la plataforma:
+
+![image](https://user-images.githubusercontent.com/69701568/203267989-36076882-853f-4c58-a777-3aaebe367dbd.png)
+
+Una vez que ya se subieron los archivos que contienen los códigos se compilan junto con OpenMP:
+
+![image](https://user-images.githubusercontent.com/69701568/203268397-b3562079-7401-49d3-b1af-0ef0ea7b00e4.png)
+
+Y se ejecutan usando ./a.out
+
 # **Resultados**
 Luego de correr la siguientes actividades estos son los resultados:
 
