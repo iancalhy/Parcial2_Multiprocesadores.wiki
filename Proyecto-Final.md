@@ -11,7 +11,9 @@ Se espera un rendimiento bueno, no mayor al del equipo personal del cual estas s
 # **Resultados**
 Luego de correr la siguientes actividades estos son los resultados:
 
+## Actividad 1.3
 Para la actividad 1.3 obtenemos:
+
 PCIan:
 
 ![image](https://user-images.githubusercontent.com/69701568/203246172-a77e39d2-a3bb-43bc-b4c1-34950f2736b5.png)
@@ -22,8 +24,9 @@ Máquina Virtual:
 
 Tuvo mejor tiempo de ejecución la maquina virtual.
 
-Para la actividad 1.4:
-Se usaron 10000000 de pasos para que la maquina virtual lo pudiera ejecutar y estas son las gráficas obtenidas:
+## Actividad 1.4
+
+Para la actividad 1.4 se usaron 10000000 de pasos para que la maquina virtual lo pudiera ejecutar y estas son las gráficas obtenidas:
 
 PCIan: (tiempo mínimo = 0.01)
 
@@ -32,3 +35,5 @@ PCIan: (tiempo mínimo = 0.01)
 Máquina Virtual: (tiempo mínimo = 0.043128)
 
 ![image](https://user-images.githubusercontent.com/69701568/203252391-2af314e0-98eb-4b3e-bc41-e193f698bc8e.png)
+
+El equipo personal obtuvo un mejor rendimiento y la gráfica lo refleja.
