@@ -25,7 +25,6 @@ Máquina Virtual:
 Tuvo mejor tiempo de ejecución la maquina virtual.
 
 ## Actividad 1.4
-
 Para la actividad 1.4 se usaron 10000000 de pasos para que la maquina virtual lo pudiera ejecutar y estas son las gráficas obtenidas:
 
 PCIan: (tiempo mínimo = 0.01)
@@ -37,3 +36,82 @@ Máquina Virtual: (tiempo mínimo = 0.043128)
 ![image](https://user-images.githubusercontent.com/69701568/203252391-2af314e0-98eb-4b3e-bc41-e193f698bc8e.png)
 
 El equipo personal obtuvo un mejor rendimiento y la gráfica lo refleja.
+
+## Actividad 1.5
+Para el programa de la memoria RAM obtenemos lo siguiente:
+
+PCIan:
+
+![image](https://user-images.githubusercontent.com/69701568/203254623-073e85c3-ca5c-4da8-a2b8-fcf39ff2a30e.png)
+
+Máquina Virtual:
+
+![image](https://user-images.githubusercontent.com/69701568/203254878-b6fb26bc-93b8-49dc-a928-be3427629813.png)
+
+En términos de memoria RAM obtenemos un mejor desempeño del equipo personal al tener significativamente más RAM.
+
+Para el programa del disco duro:
+
+PCIan:
+
+![image](https://user-images.githubusercontent.com/69701568/203255150-f542a735-02bc-41d6-b324-619a77da6344.png)
+
+Máquina Virtual:
+
+![image](https://user-images.githubusercontent.com/69701568/203255495-bdb5ce33-8974-4d8b-92ca-8f76e62e1fff.png)
+
+Se infiere que la capacidad del disco duro virtual no se asemeja a la de un disco duro estado sólido.
+
+Para la caché:
+
+PCIan:
+
+![image](https://user-images.githubusercontent.com/69701568/203255654-7c55797f-c8b5-4cba-acf6-0412b8a61f23.png)
+
+Máquina Virtual:
+
+![image](https://user-images.githubusercontent.com/69701568/203255820-6b6d58c2-f085-4392-89f5-b9cc55603df0.png)
+
+En este único caso la caché obtuvo mejores tiempos, esto puede deberse a que la computadora ejecuta más programas en la caché y la maquina virtual se encuentra más libre.
+
+## Actividad 2.1
+Para la actividad 2.1 estos son los resultados:
+
+PCIan:
+
+![image](https://user-images.githubusercontent.com/69701568/203259034-5b66eb0a-eb44-4a0f-9ce3-d8e4787b9800.png)
+
+Máquina Virtual:
+
+![image](https://user-images.githubusercontent.com/69701568/203260637-3cc209ee-8a7c-463b-834d-d849b795ea82.png)
+
+Por muy pocos segundos gana la máquina virtual, la calidad de fotos es muy similar.
+
+## Actividad 2.2
+Para la actividad 2.2 estos son los resultados con un solo hilo:
+
+PCIan:
+
+![image](https://user-images.githubusercontent.com/69701568/203263443-62367d9e-9183-4734-93b8-90ffd461dbaa.png)
+
+Máquina Virtual:
+
+![image](https://user-images.githubusercontent.com/69701568/203263669-3608b302-3817-4b7b-8d14-1ebf91b7b866.png)
+
+Podemos observar que en este caso la máquina virtual obtiene mejores tiempos.
+
+Para más hilos:
+
+PCIan:
+
+![image](https://user-images.githubusercontent.com/69701568/203264744-3f0f2461-2abd-426b-9621-f80c32eb1a8a.png)
+
+Máquina Virtual:
+
+![image](https://user-images.githubusercontent.com/69701568/203264940-ce978f6e-7399-4170-9c1b-2851a4bb1a05.png)
+
+Sorprendentemente el tiempo se incrementó en el equipo personal notoriamente, pero en la máquina virtual no fue así.
+
+#**Conclusión**
+En conclusión, podemos ver que las maquinas virtuales en la nube son una buena opción para realizar ciertos procesos, en el procesamiento de imagen fue mejor, en otros programas de operaciones de euler y área bajo la curva demostró no ser tan rápido, donde la computadora personal sí, esto se debe principalmente a la velocidad de procesamiento con la que se cuenta y las prestaciones de la RAM y el SSD de la computadora personal. Sin embargo, si se realiza una inversión en la plataforma de google cloud se puede tener una máquina virtual con mayores prestaciones, en este caso se usó una de prestaciones medianas. Sería interesante corroborar cuando se incrementen las prestaciones qué tanto se mejora.
+
